@@ -18,8 +18,18 @@ namespace App
 
 	private:
 		void OnHello(wxCommandEvent& event);
-		void OnExit(wxCommandEvent& event);
+		void OnNewFile(wxCommandEvent& event);
+		void OnNewWindow(wxCommandEvent& event);
+		void OnOpenFile(wxCommandEvent& event);
+		void OnSaveFile(wxCommandEvent& event);
+		void OnSaveAllFiles(wxCommandEvent& event);
+		void OnUndo(wxCommandEvent& event);
+		void OnCut(wxCommandEvent& event);
+		void OnCopy(wxCommandEvent& event);
+		void OnPaste(wxCommandEvent& event);
+		void OnDelete(wxCommandEvent& event);
 		void OnAbout(wxCommandEvent& event);
+		void OnExit(wxCommandEvent& event);
 	};
 }
 
