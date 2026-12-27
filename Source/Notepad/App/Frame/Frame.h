@@ -3,6 +3,8 @@
 #ifndef FRAME_H
 #define FRAME_H
 
+#include <print>
+#include <cstdio>
 #include <string>
 #include <memory>
 
@@ -12,8 +14,15 @@ namespace App
 {
 	class Frame : public wxFrame
 	{
+	private:
+		uint32_t width, height;
+		std::string title;
+
+		wxTextCtrl* textArea;
+		wxString currentFilePath;
+
 	public:
-		Frame(uint32_t width, uint32_t height, std::string title);
+		Frame(uint32_t width, uint32_t height, const std::string& title);
 		virtual ~Frame() = default;
 
 	private:
