@@ -41,6 +41,8 @@ App::Frame::Frame(uint32_t width, uint32_t height, const std::string& title)
 	menuEdit->Append(ID_PASTE,  "&Paste\tCtrl-V");
 	menuEdit->Append(ID_DELETE, "&Delete\tDel");
 
+	wxMenu* menuView = new wxMenu;
+
 	wxMenu* menuHelp = new wxMenu;
 	menuHelp->Append(ID_HELLO, "&Hello...\tCtrl-H");
 	menuHelp->Append(wxID_ABOUT);
@@ -48,11 +50,12 @@ App::Frame::Frame(uint32_t width, uint32_t height, const std::string& title)
 	wxMenuBar* menuBar = new wxMenuBar;
 	menuBar->Append(menuFile, "&File");
 	menuBar->Append(menuEdit, "&Edit");
+	menuBar->Append(menuView, "&View");
 	menuBar->Append(menuHelp, "&Help");
 
 	SetMenuBar(menuBar);
-
-	CreateStatusBar();
+	//CreateStatusBar();
+	//SetStatusText("Text", 0);
 
 	textArea = new wxTextCtrl(this, wxID_ANY, "", wxDefaultPosition, wxDefaultSize, wxTE_MULTILINE | wxTE_RICH2 | wxBORDER_NONE);
 

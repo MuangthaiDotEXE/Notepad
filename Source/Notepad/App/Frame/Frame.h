@@ -22,7 +22,7 @@ namespace App
 		wxString currentFilePath;
 
 	public:
-		Frame(uint32_t width, uint32_t height, const std::string& title);
+		Frame(uint32_t width = 854u, uint32_t height = 480u, const std::string& title = "Application");
 		virtual ~Frame() = default;
 
 	private:
